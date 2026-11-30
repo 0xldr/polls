@@ -21,7 +21,7 @@ end_date: $YYYY-MM-DDT16:00:00
 
 # Poll: $GenericChange - $date_MONTH_DD,_YYYY
 
-The $poll_deployers have placed a Governance Poll into the voting system on behalf of the $poll_source. This Governance [Poll](https://sky-atlas.io/#999e4aff-e61b-4097-87a8-153afae5098b) will be active for three days beginning on $date_DAY,_MONTH_DD at 16:00 UTC.
+The $poll_deployers have placed a Governance Poll into the voting system on behalf of the $poll_source. This Governance [Poll](https://sky-atlas.io/#416c18a1-f11a-4158-b00f-29f8822ca170) will be active for three days beginning on $date_DAY,_MONTH_DD at 16:00 UTC.
 
 **This is an approval vote to select a single winning outcome.**
 
@@ -57,4 +57,3 @@ If you are new to voting in the Sky Protocol, please see the [voting guide](http
 Additional information about the Governance process can be found in the [Operational Manual](https://manual.makerdao.com).
 
 To add current and upcoming votes to your calendar, please see the [Governance Calendar](https://manual.makerdao.com/makerdao/calendars/governance-calendar).
-
