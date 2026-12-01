@@ -52,7 +52,7 @@ This poll implements a **Minimum Positive Participation** value. The Minimum Pos
 **If the votes for the 'Yes' option exceed the votes for the 'No' option AND the votes for the 'Yes' option equal or exceed 480,000,000 SKY, then the following actions will be taken:**
 
 - The associated Pull Request will be merged into The Atlas.
-- The transfer of 5,000,000 USDS from the Grove SubProxy to the Grove Foundation Multisig will be authorized for inclusion in an upcoming Executive Vote, subject to the applicable governance and risk approval requirements.
+- The transfer of 5,000,000 USDS from the Grove SubProxy to the Grove Foundation Multisig will be authorized for inclusion in the Sky Core Spell of the December 3, 2026 Executive Vote, subject to the applicable governance and risk approval requirements.
 
 ---
 
